@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment 1 — Interactive Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <a class="back-link" href="../index.html">&larr; Week 2 Tasks</a>
+    <p class="eyebrow">Week 2 &bull; Assignment 1</p>
+    <h1>Interactive Image Gallery</h1>
+    <p class="subtitle">
+      Hover over any artwork to preview animations, and click to open it in the lightbox viewer.
+    </p>
+  </header>
+
+  <main class="container">
+    <section class="gallery-grid" id="galleryGrid" aria-label="Image gallery">
+      <figure class="gallery-card" tabindex="0" data-index="0">
+        <img src="images/01-alpine-sunrise.svg" alt="Alpine Sunrise" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Landscape</span>
+          <h2>Alpine Sunrise</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="1">
+        <img src="images/02-pacific-waves.svg" alt="Pacific Waves" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Seascape</span>
+          <h2>Pacific Waves</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="2">
+        <img src="images/03-sahara-dunes.svg" alt="Sahara Dunes" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Desert</span>
+          <h2>Sahara Dunes</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="3">
+        <img src="images/04-neon-skyline.svg" alt="Neon Skyline" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Cyberpunk</span>
+          <h2>Neon Skyline</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="4">
+        <img src="images/05-emerald-forest.svg" alt="Emerald Forest" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Nature</span>
+          <h2>Emerald Forest</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="5">
+        <img src="images/06-cosmic-rings.svg" alt="Cosmic Rings" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Space</span>
+          <h2>Cosmic Rings</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="6">
+        <img src="images/07-bauhaus-geometry.svg" alt="Bauhaus Geometry" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Abstract</span>
+          <h2>Bauhaus Geometry</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-card" tabindex="0" data-index="7">
+        <img src="images/08-northern-aurora.svg" alt="Northern Aurora" loading="lazy" />
+        <figcaption class="card-overlay">
+          <span class="card-tag">Night Sky</span>
+          <h2>Northern Aurora</h2>
+          <span class="card-hint">Click to enlarge</span>
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-hidden="true"
+  >
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        &#10094;
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <div>
+            <span class="lightbox-tag" id="lightboxTag"></span>
+            <h2 id="lightboxTitle"></h2>
+          </div>
+          <span class="lightbox-counter" id="lightboxCounter"></span>
+        </figcaption>
+      </figure>
+
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+        &#10095;
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

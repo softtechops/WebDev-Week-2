@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="cosmosBg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <linearGradient id="planetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#cosmosBg)"/>
+  <circle cx="120" cy="95" r="2.5" fill="#fff"/>
+  <circle cx="230" cy="180" r="1.5" fill="#c4b5fd"/>
+  <circle cx="660" cy="120" r="3" fill="#fde68a"/>
+  <circle cx="710" cy="390" r="2" fill="#fff"/>
+  <circle cx="150" cy="460" r="2" fill="#93c5fd"/>
+  <circle cx="570" cy="490" r="1.5" fill="#fff"/>
+  <circle cx="400" cy="295" r="115" fill="url(#planetGrad)"/>
+  <ellipse cx="400" cy="295" rx="220" ry="44" fill="none" stroke="#e9d5ff" stroke-width="10" opacity="0.7" transform="rotate(-16 400 295)"/>
+  <circle cx="615" cy="185" r="24" fill="#38bdf8" opacity="0.9"/>
+</svg>

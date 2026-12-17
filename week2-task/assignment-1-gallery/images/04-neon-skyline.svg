@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="neonSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="glowBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#neonSky)"/>
+  <circle cx="400" cy="240" r="130" fill="#ec4899" opacity="0.22"/>
+  <circle cx="400" cy="240" r="95" fill="url(#glowBar)" opacity="0.85"/>
+  <rect x="60" y="250" width="90" height="350" fill="#0f172a"/>
+  <rect x="170" y="180" width="110" height="420" fill="#1e293b"/>
+  <rect x="300" y="290" width="80" height="310" fill="#0f172a"/>
+  <rect x="405" y="150" width="120" height="450" fill="#1e293b"/>
+  <rect x="545" y="230" width="95" height="370" fill="#0f172a"/>
+  <rect x="660" y="200" width="90" height="400" fill="#1e293b"/>
+  <rect x="190" y="210" width="22" height="12" fill="#22d3ee"/>
+  <rect x="235" y="210" width="22" height="12" fill="#22d3ee"/>
+  <rect x="190" y="240" width="22" height="12" fill="#f472b6"/>
+  <rect x="430" y="185" width="70" height="10" fill="#ec4899"/>
+  <rect x="430" y="215" width="25" height="14" fill="#22d3ee"/>
+  <rect x="475" y="215" width="25" height="14" fill="#22d3ee"/>
+  <rect x="565" y="260" width="55" height="8" fill="#38bdf8"/>
+  <rect x="0" y="560" width="800" height="40" fill="#020617"/>
+  <line x1="0" y1="560" x2="800" y2="560" stroke="#22d3ee" stroke-width="3"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="forestSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="60%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#forestSky)"/>
+  <circle cx="580" cy="150" r="55" fill="#ecfdf5" opacity="0.85"/>
+  <path d="M0 420 L90 290 L180 420 L270 260 L360 420 L460 280 L550 420 L650 250 L740 420 L800 340 L800 600 L0 600 Z" fill="#047857" opacity="0.7"/>
+  <path d="M0 470 L130 330 L250 470 L370 310 L490 470 L610 340 L730 470 L800 390 L800 600 L0 600 Z" fill="#065f46"/>
+  <path d="M0 530 L160 390 L310 530 L450 380 L600 530 L740 400 L800 460 L800 600 L0 600 Z" fill="#022c22"/>
+  <ellipse cx="400" cy="485" rx="450" ry="30" fill="#d1fae5" opacity="0.2"/>
+</svg>

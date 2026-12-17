@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q3 — Responsive 3-Column CSS Grid</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <a class="back-link" href="../index.html">&larr; Back to Practice Tasks</a>
+      <p class="eyebrow">Practice Question 3</p>
+      <h1>Responsive 3-Column CSS Grid</h1>
+      <p class="lead">
+        Resize the browser window to see the layout switch from 3 columns (desktop) to 2 columns
+        (tablet) and 1 column (mobile).
+      </p>
+    </header>
+
+    <section class="grid-layout" aria-label="Three column grid layout">
+      <article class="grid-card">
+        <span class="num">01</span>
+        <h2>Semantic Structure</h2>
+        <p>Clean HTML5 landmarks (<code>header</code>, <code>main</code>, <code>section</code>, <code>article</code>) keep layout and meaning separated.</p>
+      </article>
+
+      <article class="grid-card">
+        <span class="num">02</span>
+        <h2>Grid Tracks</h2>
+        <p>Uses <code>grid-template-columns: repeat(3, 1fr)</code> with a consistent <code>1.5rem</code> gap.</p>
+      </article>
+
+      <article class="grid-card">
+        <span class="num">03</span>
+        <h2>Responsive Media Queries</h2>
+        <p>Collapses to 2 columns below <code>900px</code> and 1 column below <code>600px</code>.</p>
+      </article>
+
+      <article class="grid-card">
+        <span class="num">04</span>
+        <h2>Consistent Box Model</h2>
+        <p>Shared padding, rounded borders, and subtle elevation ensure balanced card proportions.</p>
+      </article>
+
+      <article class="grid-card">
+        <span class="num">05</span>
+        <h2>Fluid Typography</h2>
+        <p>Headings scale smoothly using <code>clamp()</code> across laptop, tablet, and phone viewports.</p>
+      </article>
+
+      <article class="grid-card">
+        <span class="num">06</span>
+        <h2>Accessible Contrast</h2>
+        <p>High-contrast foreground and background pairings keep content legible in every column.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

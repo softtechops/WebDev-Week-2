@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment 2 — Digital Clock &amp; Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <a class="back-link" href="../index.html">&larr; Week 2 Tasks</a>
+      <p class="eyebrow">Week 2 &bull; Assignment 2</p>
+      <h1>Digital Clock &amp; Countdown Timer</h1>
+      <p class="subtitle">
+        Powered by JavaScript <code>Date()</code> and <code>setInterval()</code>.
+      </p>
+    </header>
+
+    <section class="panels">
+      <!-- Live Digital Clock -->
+      <article class="card clock-card" aria-label="Live digital clock">
+        <div class="card-top">
+          <span class="badge">Live Time</span>
+          <button class="toggle-btn" id="formatToggle" type="button">
+            Switch to 12-Hour
+          </button>
+        </div>
+
+        <div class="clock-display" id="clockDisplay" aria-live="off">
+          <span id="clockTime">00:00:00</span>
+          <span class="ampm" id="clockAmPm"></span>
+        </div>
+
+        <p class="clock-date" id="clockDate">Loading date...</p>
+      </article>
+
+      <!-- Countdown Timer -->
+      <article class="card countdown-card" aria-label="Countdown timer">
+        <div class="card-top">
+          <span class="badge badge-amber">Countdown</span>
+          <span class="target-label" id="targetLabel">New Year</span>
+        </div>
+
+        <div class="countdown-grid" id="countdownGrid">
+          <div class="time-box">
+            <span class="time-value" id="daysVal">00</span>
+            <span class="time-unit">Days</span>
+          </div>
+          <div class="time-box">
+            <span class="time-value" id="hoursVal">00</span>
+            <span class="time-unit">Hours</span>
+          </div>
+          <div class="time-box">
+            <span class="time-value" id="minutesVal">00</span>
+            <span class="time-unit">Minutes</span>
+          </div>
+          <div class="time-box">
+            <span class="time-value" id="secondsVal">00</span>
+            <span class="time-unit">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-status" id="countdownStatus"></p>
+
+        <form class="countdown-controls" id="targetForm">
+          <label for="targetDateInput">Custom target date &amp; time</label>
+          <div class="control-row">
+            <input type="datetime-local" id="targetDateInput" required />
+            <button type="submit" class="btn-primary">Set Target</button>
+            <button type="button" class="btn-secondary" id="resetNewYearBtn">
+              Reset to New Year
+            </button>
+          </div>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
